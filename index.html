@@ -994,46 +994,6 @@ customer-story-section{grid-template-columns:1fr;gap:24px;padding:0 20px;margin-
 @media(max-width:1000px){.spheres-container{grid-template-columns:repeat(2,minmax(0,1fr))!important;max-width:760px!important}}
 @media(max-width:520px){.spheres-container{grid-template-columns:repeat(2,minmax(0,1fr))!important;padding:0 12px!important;gap:12px!important}.big-sphere-card{width:100%;max-width:210px!important}.em-added-row{grid-template-columns:1fr;padding:8px}.em-block-tools{top:5px;left:5px}.em-block-tools button{min-height:40px}}
 
-
-/* Spare-parts directory transferred from the previous Electro Med website */
-.spareparts-intro{margin-top:7px;color:#607087;font-size:14px}
-.spareparts-panel{background:#fff;border:1px solid #dce5ea;border-radius:8px;padding:clamp(20px,3vw,34px);box-shadow:0 8px 26px rgba(16,47,77,.055)}
-.spareparts-toolbar{padding:18px;background:#f2f7fa;border:1px dashed #9db9ca;border-radius:7px;margin-bottom:22px}
-.spareparts-toolbar[hidden],.spareparts-empty[hidden]{display:none}
-.spareparts-toolbar label{display:block;font-size:13px;font-weight:750;color:#102f4d;margin-bottom:8px}
-.spareparts-add-row{display:flex;gap:10px}
-.spareparts-add-row input{min-width:0;flex:1;padding:12px;border:1px solid #cbd9e2;border-radius:4px;font:inherit}
-.bulk-spareparts-label{display:block;margin-top:18px!important}
-.bulk-spareparts-input{display:block;width:100%;min-height:150px;resize:vertical;padding:13px;border:1px solid #cbd9e2;border-radius:4px;font:inherit;line-height:1.55;box-sizing:border-box}
-.spareparts-bulk-actions{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin-top:10px}
-.bulk-spareparts-count{font-size:12px;color:#687b89}
-.spareparts-add-btn{border:0;border-radius:4px;padding:10px 18px;background:#0878b9;color:#fff;font-weight:700;cursor:pointer}
-.spareparts-admin-note,.spareparts-stock-note{font-size:12px;color:#687b89;margin-top:10px}
-.spareparts-empty{text-align:center;padding:38px 18px;color:#607087}
-.spareparts-empty-icon{display:block;font-size:34px;color:#0878b9;margin-bottom:8px}
-.spareparts-empty h3{color:#102f4d;font-size:19px;margin-bottom:6px}
-.spareparts-list{list-style:none;display:grid;grid-template-columns:1fr;gap:10px}
-.spareparts-list:empty{display:none}
-.spareparts-list li{display:flex;align-items:center;gap:10px;min-width:0;padding:14px 15px;background:#f7fafc;border:1px solid #e1eaf0;border-left:3px solid #0878b9;border-radius:4px;color:#263d50}
-.spareparts-list li:before{content:"✓";color:#ee6b36;font-weight:900;flex:0 0 auto}
-.sparepart-name{flex:1;min-width:0;overflow-wrap:anywhere}
-.spareparts-list .delete-sparepart{display:none;border:0;border-radius:4px;padding:5px 8px;background:#fcebea;color:#a93226;font-size:12px;font-weight:700;cursor:pointer}
-.spareparts-editing .delete-sparepart{display:block}
-.spareparts-editing .sparepart-name[contenteditable="true"]{outline:2px dashed #ee6b36;outline-offset:3px;background:#fff8f3}
-.spareparts-add-row{flex-direction:column}
-@media(min-width:620px){.spareparts-add-row{flex-direction:row;align-items:center}.spareparts-add-row input{max-width:520px}}
-@media(max-width:600px){#page-spareparts .page-header-flex{align-items:flex-start}.spareparts-panel{padding:18px}.spareparts-bulk-actions{align-items:flex-start;flex-direction:column}.spareparts-add-btn{width:100%}}
-
-
-/* Spare Parts is a home category sphere; sphere text remains directly editable in website edit mode. */
-#page-home .spheres-container{grid-template-columns:repeat(5,minmax(0,1fr))!important;max-width:1500px!important}
-#page-home .big-sphere-card h3,#page-home .big-sphere-card p{cursor:text}
-body.em-site-editing #page-home .big-sphere-card{cursor:default!important;outline:2px dashed rgba(8,120,185,.28);outline-offset:3px}
-body.em-site-editing #page-home .big-sphere-card h3[contenteditable="true"],body.em-site-editing #page-home .big-sphere-card p[contenteditable="true"]{cursor:text!important;outline:2px dashed #f26522;background:#fff9f5;border-radius:3px;padding:4px;min-width:2ch}
-@media(max-width:1100px){#page-home .spheres-container{grid-template-columns:repeat(3,minmax(0,1fr))!important}}
-@media(max-width:700px){#page-home .spheres-container{grid-template-columns:repeat(2,minmax(0,1fr))!important}}
-@media(max-width:430px){#page-home .spheres-container{grid-template-columns:1fr!important}}
-
 </style>
 </head>
 <body>
@@ -1161,8 +1121,8 @@ body.em-site-editing #page-home .big-sphere-card h3[contenteditable="true"],body
 <div aria-label="Spare parts and used equipment gear icon" class="sphere-image-wrapper symbol-gear">
 <svg aria-label="Gear and service symbol" role="img" viewbox="0 0 120 120"><g fill="#0072bc" transform="translate(60 60)"><path d="M-9-48H9L13-34 23-30 35-38 48-25 40-13 44-3 58 1V19L44 23 40 33 48 45 35 58 23 49 13 53 9 67H-9L-13 53-23 49-35 58-48 45-40 33-44 23-58 19V1L-44-3-40-13-48-25-35-38-23-30-13-34Z" transform="scale(.75)"></path><circle fill="#fff" r="23"></circle><circle fill="#f26522" r="15"></circle><path d="M-4-11L4-11 0-2 8-2-5 14-2 3-9 3Z" fill="#fff"></path></g></svg>
 </div>
-<h3>Like-New Medical Equipment</h3>
-<p>Carefully inspected and quality-checked pre-owned medical equipment.</p>
+<h3>Spare Parts &amp; Used Equipment</h3>
+<p>Replacement parts, electronic boards, service components, and carefully checked used equipment.</p>
 </div>
 <div class="big-sphere-card" onclick="showPage('products')">
 <div aria-label="Training courses book icon" class="sphere-image-wrapper symbol-book">
@@ -1759,7 +1719,7 @@ body.em-site-editing #page-home .big-sphere-card h3[contenteditable="true"],body
    el.appendChild(bar);
   });
  }
- function setEditing(on){
+  function setEditing(on){
   editing=on;document.body.classList.toggle('em-site-editing',on);
   toggle.setAttribute('aria-pressed',String(on));toggle.textContent=on?'✓ Editing enabled':'✎ Edit website';tools.hidden=!on;
   document.querySelectorAll('main '+textSelector+',header .logo-container,header nav a,header .search-bar,footer p').forEach(el=>{
@@ -1810,163 +1770,6 @@ body.em-site-editing #page-home .big-sphere-card h3[contenteditable="true"],body
  });
  const observer=new MutationObserver(()=>{if(editing){enableMediaTools();addBlockTools();}});observer.observe(document.body,{childList:true,subtree:true});
  document.addEventListener('keydown',e=>{if(editing&&(e.ctrlKey||e.metaKey)&&e.key.toLowerCase()==='s'){e.preventDefault();save();}});
-})();
-
-</script>
-
-<script>
-
-/* Spare-parts directory: add, rename, remove and bulk import; saved in this browser. */
-(function initElectroMedSpareParts(){
-  const main = document.querySelector('main.container');
-  if (!main) return;
-
-  if (!document.getElementById('page-spareparts')) {
-    const markup = "<div class=\"page\" id=\"page-spareparts\">\n<div class=\"page-header-flex\">\n<div>\n<h2 class=\"page-title\">Available Spare Parts</h2>\n<p class=\"spareparts-intro\">Browse the spare parts currently listed by Electro Med. Contact our team to confirm stock and compatibility.</p>\n</div>\n<div class=\"admin-controls\">\n<button class=\"admin-btn\" id=\"spareEditBtn\" onclick=\"toggleSparePartsEdit()\" type=\"button\">\u270f\ufe0f Edit List</button>\n<button class=\"admin-btn\" onclick=\"showPage('contact')\" type=\"button\">Contact Us</button>\n</div>\n</div>\n<section class=\"spareparts-panel\">\n<div class=\"spareparts-toolbar\" hidden=\"\" id=\"sparePartsToolbar\">\n<label for=\"newSparePartName\">Add spare part name</label>\n<div class=\"spareparts-add-row\">\n<input id=\"newSparePartName\" placeholder=\"Add one spare part name\" type=\"text\"/>\n<button class=\"spareparts-add-btn\" onclick=\"addSparePart()\" type=\"button\">\uff0b Add item</button>\n</div>\n<label class=\"bulk-spareparts-label\" for=\"bulkSparePartsInput\">Paste a large list \u2014 one spare part per line</label>\n<textarea class=\"bulk-spareparts-input\" id=\"bulkSparePartsInput\" placeholder=\"Paste your complete list here\u2026\nPatient monitor power supply board\nECG cable\nVentilator flow sensor\nInfusion pump keypad\" rows=\"10\" spellcheck=\"false\"></textarea>\n<div class=\"spareparts-bulk-actions\">\n<button class=\"spareparts-add-btn\" id=\"bulkSparePartsImportBtn\" onclick=\"importSparePartsLines()\" type=\"button\">\uff0b Import list</button>\n<span aria-live=\"polite\" class=\"bulk-spareparts-count\" id=\"bulkSparePartsCount\">Paste or type your list. Every non-empty line becomes a separate row.</span>\n</div>\n<p class=\"spareparts-admin-note\">You can rename or remove rows after importing. Changes are saved automatically in this browser.</p>\n</div>\n<div class=\"spareparts-empty\" id=\"sparePartsEmpty\">\n<span aria-hidden=\"true\" class=\"spareparts-empty-icon\">\u2699</span>\n<h3>Spare parts list is being updated</h3>\n<p>Please contact Electro Med for current availability, or use Edit List to add available items.</p>\n</div>\n<ul aria-live=\"polite\" class=\"spareparts-list\" id=\"sparePartsList\"></ul>\n<p class=\"spareparts-stock-note\">Availability is subject to confirmation. Please contact us with the equipment brand and model.</p>\n</section>\n</div>";
-    const productsPage = document.getElementById('page-products');
-    if (productsPage) productsPage.insertAdjacentHTML('afterend', markup);
-    else main.insertAdjacentHTML('beforeend', markup);
-  }
-
-  // Spare Parts is accessed from the home-page category spheres, not the main header navigation.
-  document.getElementById('nav-spareparts')?.closest('li')?.remove();
-  const sphereContainer = document.querySelector('#page-home .spheres-container');
-  // Apply the revised category wording even if an older edited homepage is restored from local storage.
-  const categorySpheres = sphereContainer ? sphereContainer.querySelectorAll('.big-sphere-card') : [];
-  if (categorySpheres[1]) {
-    const title = categorySpheres[1].querySelector('h3');
-    const description = categorySpheres[1].querySelector('p');
-    if (title) title.textContent = 'Like-New Medical Equipment';
-    if (description) description.textContent = 'Carefully inspected and quality-checked pre-owned medical equipment.';
-  }
-  if (sphereContainer && !document.getElementById('sphere-spareparts')) {
-    const sphere = document.createElement('div');
-    sphere.className = 'big-sphere-card';
-    sphere.id = 'sphere-spareparts';
-    sphere.setAttribute('role','button'); sphere.setAttribute('tabindex','0');
-    sphere.addEventListener('keydown', event => { if ((event.key === 'Enter' || event.key === ' ') && !document.body.classList.contains('em-site-editing')) { event.preventDefault(); showPage('spareparts'); } });
-    sphere.setAttribute('onclick', "if(!document.body.classList.contains('em-site-editing'))showPage('spareparts')");
-    sphere.innerHTML = '<div class="sphere-image-wrapper" aria-label="Spare parts icon"><svg viewBox="0 0 120 120" role="img" aria-label="Spare parts gear"><g transform="translate(60 60)" fill="none" stroke="#0072bc" stroke-width="7"><circle r="27"/><circle r="10" stroke="#f26522"/><path d="M0-48V-34M0 34V48M48 0H34M-34 0H-48M34-34L24-24M-24 24L-34 34M34 34L24 24M-24-24L-34-34" stroke-linecap="round"/></g></svg></div><h3>Spare Parts</h3><p>Browse available replacement parts, electronic boards, accessories, and service components.</p>';
-    sphereContainer.appendChild(sphere);
-  }
-  // Keep card navigation from hijacking clicks while the website editor is active.
-  document.querySelectorAll('#page-home .big-sphere-card').forEach(card => {
-    card.addEventListener('click', event => {
-      if (document.body.classList.contains('em-site-editing')) {
-        event.preventDefault(); event.stopImmediatePropagation();
-      }
-    }, true);
-  });
-
-  const SPARE_PARTS_STORAGE_KEY = 'electromed_available_spare_parts_v1';
-  let sparePartsEditMode = false;
-
-  function getSpareParts(){
-    try{
-      const saved=localStorage.getItem(SPARE_PARTS_STORAGE_KEY);
-      const parsed=saved?JSON.parse(saved):[];
-      return Array.isArray(parsed)?parsed.filter(item=>typeof item==='string'):[];
-    }catch(error){return [];}
-  }
-  function updateSparePartsEmptyState(){
-    const list=document.getElementById('sparePartsList');
-    const empty=document.getElementById('sparePartsEmpty');
-    if(list&&empty) empty.hidden=list.children.length>0;
-  }
-  function saveSpareParts(){
-    const names=[...document.querySelectorAll('#sparePartsList .sparepart-name')]
-      .map(el=>el.textContent.trim()).filter(Boolean);
-    try{localStorage.setItem(SPARE_PARTS_STORAGE_KEY,JSON.stringify(names));}
-    catch(error){console.warn('Could not save the spare-parts list in this browser.',error);}
-    updateSparePartsEmptyState();
-  }
-  function applySparePartsEditMode(){
-    const page=document.getElementById('page-spareparts');
-    const toolbar=document.getElementById('sparePartsToolbar');
-    const button=document.getElementById('spareEditBtn');
-    if(!page||!toolbar||!button)return;
-    page.classList.toggle('spareparts-editing',sparePartsEditMode);
-    toolbar.hidden=!sparePartsEditMode;
-    page.querySelectorAll('.sparepart-name').forEach(el=>{
-      el.setAttribute('contenteditable',sparePartsEditMode?'true':'false');
-      el.setAttribute('role',sparePartsEditMode?'textbox':'listitem');
-      el.setAttribute('aria-label','Spare part name');
-    });
-    button.classList.toggle('active-mode',sparePartsEditMode);
-    button.textContent=sparePartsEditMode?'✓ Finish Editing':'✏️ Edit List';
-  }
-  function createSparePartRow(name){
-    const list=document.getElementById('sparePartsList');
-    if(!list)return;
-    const li=document.createElement('li');
-    const label=document.createElement('span');
-    label.className='sparepart-name';
-    label.textContent=name;
-    label.setAttribute('spellcheck','true');
-    label.addEventListener('input',saveSpareParts);
-    label.addEventListener('blur',saveSpareParts);
-    const remove=document.createElement('button');
-    remove.type='button';
-    remove.className='delete-sparepart';
-    remove.textContent='Remove';
-    remove.setAttribute('aria-label','Remove '+name);
-    remove.addEventListener('click',()=>{
-      if(confirm('Remove this spare part from the list?')){li.remove();saveSpareParts();}
-    });
-    li.append(label,remove);
-    list.appendChild(li);
-    applySparePartsEditMode();
-  }
-  function renderSpareParts(){
-    const list=document.getElementById('sparePartsList');
-    if(!list)return;
-    list.replaceChildren();
-    getSpareParts().forEach(createSparePartRow);
-    applySparePartsEditMode();
-    updateSparePartsEmptyState();
-  }
-  window.toggleSparePartsEdit=function(){
-    sparePartsEditMode=!sparePartsEditMode;
-    applySparePartsEditMode();
-    if(!sparePartsEditMode)saveSpareParts();
-    else document.getElementById('newSparePartName')?.focus();
-  };
-  window.addSparePart=function(){
-    const input=document.getElementById('newSparePartName');
-    if(!input)return;
-    const name=input.value.trim();
-    if(!name){input.focus();return;}
-    createSparePartRow(name);input.value='';saveSpareParts();input.focus();
-  };
-  function getBulkSparePartLines(){
-    const input=document.getElementById('bulkSparePartsInput');
-    return input?input.value.replace(/\r/g,'').split('\n').map(line=>line.trim()).filter(Boolean):[];
-  }
-  function updateBulkSparePartsCount(){
-    const count=document.getElementById('bulkSparePartsCount');
-    const lines=getBulkSparePartLines();
-    if(count)count.textContent=lines.length
-      ?`${lines.length} non-empty line${lines.length===1?'':'s'} ready to import — one line = one row.`
-      :'Paste or type your list. Every non-empty line becomes a separate row.';
-  }
-  window.importSparePartsLines=function(){
-    const input=document.getElementById('bulkSparePartsInput');
-    const lines=getBulkSparePartLines();
-    if(!input)return;
-    if(!lines.length){input.focus();updateBulkSparePartsCount();return;}
-    lines.forEach(createSparePartRow);saveSpareParts();input.value='';
-    const count=document.getElementById('bulkSparePartsCount');
-    if(count)count.textContent=`${lines.length} spare-part row${lines.length===1?'':'s'} imported successfully.`;
-    input.focus();
-  };
-  document.getElementById('bulkSparePartsInput')?.addEventListener('input',updateBulkSparePartsCount);
-  document.getElementById('bulkSparePartsInput')?.addEventListener('keydown',event=>{
-    if((event.ctrlKey||event.metaKey)&&event.key==='Enter'){event.preventDefault();window.importSparePartsLines();}
-  });
-  document.getElementById('newSparePartName')?.addEventListener('keydown',event=>{
-    if(event.key==='Enter'){event.preventDefault();window.addSparePart();}
-  });
-  renderSpareParts();
 })();
 
 </script>
